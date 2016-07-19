@@ -8,3 +8,6 @@
 * [AlterElementModifier](https://github.com/gorateron/ElementalWeaponEnhancements/wiki/AlterElementModifier)
 * [GetElementName](https://github.com/gorateron/ElementalWeaponEnhancements/wiki/GetElementName)
 * [GetElementMod](https://github.com/gorateron/ElementalWeaponEnhancements/wiki/GetElementMod)
+* [CountElements](https://github.com/gorateron/ElementalWeaponEnhancements/wiki/CountElements)
+* [GetElementType](https://github.com/gorateron/ElementalWeaponEnhancements/wiki/GetElementType)
+* [GetModElements](https://github.com/gorateron/ElementalWeaponEnhancements/wiki/GetModElements)
