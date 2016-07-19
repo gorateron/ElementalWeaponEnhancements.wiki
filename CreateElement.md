@@ -5,6 +5,8 @@ Creates a new element. This call has 3 required arguments:
 1. the name of the element
 1. the tooltip color for the element
 
+_**This should be called in a mod's Load() hook**_
+
 > Parameters: `elementMod, elementName, elementColor, onHitNPC = null, onHitPVP = null, modifyHitNPC = null, modifyHitPVP = null, projectileOnHitNPC = null, projectileOnHitPVP = null, projectileModifyHitNPC = null, projectileModifyHitPVP = null`
 
 **elementMod**: the mod that adds the element, usually you pass 'this' or 'mod' (as a reference to your Terraria.ModLoader.Mod (Mod) class)
